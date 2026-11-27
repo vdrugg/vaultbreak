@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VAULTBREAK — Лаунчер</title>
+</head>
+<body>
+  <div class="launcher-shell">
+    <div class="titlebar">
+      <div class="titlebar-brand">VAULTBREAK LAUNCHER · v1.0.0</div>
+      <button class="titlebar-close" id="btn-close">×</button>
+    </div>
+
+    <div class="hero-stage">
+      <img src="/assets/art/cover_hero.png" class="hero-img" alt="VAULTBREAK Key Art" />
+      <div class="hero-overlay">
+        <span class="hero-kicker">3D CO-OP EXTRACTION &amp; HIDEOUT</span>
+        <h1 class="hero-title">VAULTBREAK</h1>
+        <p class="hero-desc">
+          Процедурные городские рейды, взлом банковских хранилищ от отмычки до термитного резака,
+          прокачка бункера и кооператив до 4 игроков по локальной сети без интернета.
+        </p>
+      </div>
+    </div>
+
+    <div class="launcher-grid">
+      <div class="panel">
+        <div class="panel-title">Сетевой статус (Wi-Fi / Точка доступа)</div>
+        <div class="lan-ips" id="lan-ips-box">Определение локальных IP-адресов...</div>
+        <div class="panel-note">Если играете по раздаче интернета с телефона — отправьте другу указанный IP-адрес и порт <strong>7777</strong>.</div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">Пресет графики перед запуском</div>
+        <div class="preset-pills" id="preset-pills">
+          <button class="pill" data-p="low">Минимальные</button>
+          <button class="pill" data-p="medium">Средние</button>
+          <button class="pill active" data-p="high">Высокие</button>
+          <button class="pill" data-p="ultra">Ультра</button>
+        </div>
+        <div class="panel-note">Пресет можно менять прямо в меню или во время рейда без перезапуска.</div>
+      </div>
+    </div>
+
+    <div class="launcher-footer">
+      <div class="patch-notes">
+        <strong>Сборка v1.0.0:</strong> 5 процедурных районов · 6 станций базы · 4 уровня дешифраторов · Вайп Престижа с тату и скинами · 3D PBR + Постобработка.
+      </div>
+      <button class="launch-btn" id="btn-launch">ЗАПУСТИТЬ ИГРУ</button>
+    </div>
+  </div>
+  <script type="module" src="/src/launcher/launcher.ts"></script>
+</body>
+</html>

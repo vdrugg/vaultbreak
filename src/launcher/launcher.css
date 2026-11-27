@@ -1,0 +1,65 @@
+* { box-sizing: border-box; user-select: none; }
+html, body {
+  margin: 0; padding: 0; width: 100%; height: 100%;
+  background: #0a0d12; color: #e6ebf2;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  overflow: hidden;
+}
+.launcher-shell {
+  display: flex; flex-direction: column; height: 100%;
+  border: 1px solid #2b3544;
+}
+.titlebar {
+  height: 36px; background: #0e131a; border-bottom: 1px solid #222b38;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 14px; -webkit-app-region: drag;
+}
+.titlebar-brand {
+  font-family: Consolas, monospace; font-size: 11px; letter-spacing: 0.14em; color: #8b99ab;
+}
+.titlebar-close {
+  -webkit-app-region: no-drag; background: transparent; border: none;
+  color: #8b99ab; font-size: 20px; cursor: pointer; padding: 0 8px;
+}
+.titlebar-close:hover { color: #e6ebf2; }
+
+.hero-stage { position: relative; height: 290px; overflow: hidden; background: #090c10; }
+.hero-img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+.hero-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgba(9,12,16,0.92) 0%, rgba(9,12,16,0.55) 55%, rgba(9,12,16,0.18) 100%);
+  padding: 34px 36px; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px;
+}
+.hero-kicker { font-family: Consolas, monospace; font-size: 11px; color: #e58e26; letter-spacing: 0.14em; }
+.hero-title { margin: 0; font-size: 42px; font-weight: 800; letter-spacing: 0.06em; }
+.hero-desc { margin: 0; max-width: 520px; font-size: 13px; color: #c4cedb; line-height: 1.45; }
+
+.launcher-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding: 16px 24px; flex: 1;
+}
+.panel {
+  background: #12171e; border: 1px solid #252f3d; border-radius: 4px;
+  padding: 14px 16px; display: flex; flex-direction: column; gap: 8px;
+}
+.panel-title { font-size: 12px; font-weight: 700; text-transform: uppercase; color: #8b99ab; letter-spacing: 0.05em; }
+.lan-ips { font-family: Consolas, monospace; font-size: 14px; color: #45b872; }
+.panel-note { font-size: 12px; color: #8b99ab; line-height: 1.4; }
+
+.preset-pills { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.pill {
+  padding: 8px 6px; background: #1a212b; border: 1px solid #2d3847; color: #d0d8e3;
+  border-radius: 3px; font-size: 12px; font-weight: 600; cursor: pointer;
+}
+.pill.active { background: rgba(229,142,38,0.18); border-color: #e58e26; color: #f7b052; }
+
+.launcher-footer {
+  padding: 14px 24px; background: #0e1319; border-top: 1px solid #222b38;
+  display: flex; align-items: center; justify-content: space-between; gap: 18px;
+}
+.patch-notes { font-size: 12px; color: #8b99ab; }
+.launch-btn {
+  padding: 13px 28px; background: #e58e26; color: #0c0f14; border: none; border-radius: 3px;
+  font-size: 14px; font-weight: 800; letter-spacing: 0.08em; cursor: pointer;
+  white-space: nowrap; flex-shrink: 0;
+}
+.launch-btn:hover { background: #f29d35; }
